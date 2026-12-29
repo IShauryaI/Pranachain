@@ -1,5 +1,9 @@
 # Pranachain: disease risk research
 
+<img width="1600" height="379" alt="PranaChain logo" src="https://github.com/user-attachments/assets/618d7748-bf0c-406b-a617-6fc8fc083d3a" />
+
+[![University of Windsor](https://img.shields.io/badge/University-of%20Windsor-003DA5)](https://www.uwindsor.ca/)
+
 The research, data and reports behind Pranachain, a healthcare project built by a team of five at the University of Windsor in Fall 2025. The goal was to estimate the risk of kidney disease, diabetes and heart disease from health data, and to let patients control who sees their results.
 
 The finished web app is in a separate repository: [HealthBeacon](https://github.com/IShauryaI/Pranachain-Project-Demo).
@@ -53,6 +57,8 @@ These are the datasets stored in this repository. The team worked with more duri
 | `Documentations`, `Final-Prototype` | Reports, slides and user manual |
 
 ## Team
+
+<img width="1226" height="698" alt="The five members of Team R.O.B.O.T.S, Group 16" src="https://github.com/user-attachments/assets/a3f6f28a-1a82-4c98-9785-34536e6b6ffe" />
 
 | Name | Work |
 | --- | --- |
